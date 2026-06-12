@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects and work by [Your Name]." />
+
+  <title>Work — [Your Name]</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ════════════════════════ HEADER ════════════════════════ -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="site-logo" aria-label="Home">
+        [YN]<span class="logo-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="site-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html" aria-current="page">Work</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ════════════════════════ MAIN ══════════════════════════ -->
+  <main id="main">
+
+    <!-- ── PAGE HERO ── -->
+    <div class="page-hero">
+      <div class="container">
+        <div class="page-hero__eyebrow">
+          <span>Portfolio</span>
+        </div>
+        <h1 class="page-hero__title">Things I've built.</h1>
+        <p class="page-hero__subtitle">
+          A selection of projects — web development, security research, and side experiments.
+        </p>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════
+         ──── FLEXIBLE SECTION ────────────────────────────────
+         This page has TWO modes. By default it shows a
+         PORTFOLIO GRID.  To switch to a BLOG INDEX instead:
+         1. Delete (or comment out) the "PORTFOLIO GRID" section below.
+         2. Uncomment the "BLOG INDEX" section further below.
+         Both share the same CSS — no style changes needed.
+    ════════════════════════════════════════════════════════ -->
+
+
+    <!-- ══════════════ MODE A: PORTFOLIO GRID ════════════════ -->
+    <section class="section" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <p class="section__label">All projects</p>
+        <h2 class="section__heading" id="portfolio-heading">Selected work</h2>
+
+        <ul class="portfolio-grid">
+
+          <!-- ── Card 1 ── -->
+          <li class="project-card">
+            <img
+              class="project-card__image"
+              src="images/project-1.jpg"
+              alt="Screenshot of Project One"
+              loading="lazy"
+              width="600"
+              height="338"
+            />
+            <div class="project-card__body">
+              <ul class="project-card__tags">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">Web</li>
+              </ul>
+              <h3 class="project-card__title">Project One</h3>
+              <p class="project-card__desc">
+                Replace this with a clear description of what you built, the
+                problem it solved, and any notable technical decisions.
+              </p>
+              <a class="project-card__link" href="#">View project</a>
+            </div>
+          </li>
+
+          <!-- ── Card 2 ── -->
+          <li class="project-card">
+            <img
+              class="project-card__image"
+              src="images/project-2.jpg"
+              alt="Screenshot of Project Two"
+              loading="lazy"
+              width="600"
+              height="338"
+            />
+            <div class="project-card__body">
+              <ul class="project-card__tags">
+                <li class="tag">Security</li>
+                <li class="tag">Research</li>
+              </ul>
+              <h3 class="project-card__title">Project Two</h3>
+              <p class="project-card__desc">
+                Describe the vulnerability you found, the platform, your
+                methodology, and the outcome (e.g. fixed, bounty awarded).
+              </p>
+              <a class="project-card__link" href="#">View writeup</a>
+            </div>
+          </li>
+
+          <!-- ── Card 3 ── -->
+          <li class="project-card">
+            <img
+              class="project-card__image"
+              src="images/project-3.jpg"
+              alt="Screenshot of Project Three"
+              loading="lazy"
+              width="600"
+              height="338"
+            />
+            <div class="project-card__body">
+              <ul class="project-card__tags">
+                <li class="tag">Node.js</li>
+                <li class="tag">Backend</li>
+              </ul>
+              <h3 class="project-card__title">Project Three</h3>
+              <p class="project-card__desc">
+                Your third project. You can add as many cards as you like —
+                the grid automatically wraps to new rows.
+              </p>
+              <a class="project-card__link" href="#">View project</a>
+            </div>
+          </li>
+
+          <!-- ── Card 4 ── -->
+          <li class="project-card">
+            <img
+              class="project-card__image"
+              src="images/project-4.jpg"
+              alt="Screenshot of Project Four"
+              loading="lazy"
+              width="600"
+              height="338"
+            />
+            <div class="project-card__body">
+              <ul class="project-card__tags">
+                <li class="tag">Arduino</li>
+                <li class="tag">Hardware</li>
+              </ul>
+              <h3 class="project-card__title">Project Four</h3>
+              <p class="project-card__desc">
+                Hardware and electronics projects can go here too.
+                Describe the build, the challenge, and what you learned.
+              </p>
+              <a class="project-card__link" href="#">Read more</a>
+            </div>
+          </li>
+
+          <!--
+            ── HOW TO ADD A NEW CARD ──
+            Copy the <li class="project-card"> block above,
+            paste it here, then update:
+              - src="images/your-image.jpg"
+              - alt text
+              - <li class="tag"> items
+              - h3 title
+              - p description
+              - <a href=""> link
+          -->
+
+        </ul>
+      </div>
+    </section>
+    <!-- ══════════ END MODE A: PORTFOLIO GRID ════════════════ -->
+
+
+    <!-- ══════════════ MODE B: BLOG INDEX ════════════════════
+         To activate: remove the comment tags around this block
+         and delete (or comment out) the PORTFOLIO GRID above.
+
+    <section class="section" aria-labelledby="blog-heading">
+      <div class="container">
+        <p class="section__label">Writing</p>
+        <h2 class="section__heading" id="blog-heading">Articles &amp; notes</h2>
+
+        <ul class="blog-list">
+
+          <li class="blog-item">
+            <time class="blog-item__date" datetime="2025-06-01">Jun 2025</time>
+            <div>
+              <h3 class="blog-item__title">
+                <a href="#">Your Article Title Here</a>
+              </h3>
+              <p class="blog-item__excerpt">
+                A one- or two-sentence summary of what this post covers.
+                Keep it factual and specific — tell the reader what they'll learn.
+              </p>
+            </div>
+          </li>
+
+          <li class="blog-item">
+            <time class="blog-item__date" datetime="2025-05-14">May 2025</time>
+            <div>
+              <h3 class="blog-item__title">
+                <a href="#">Second Article Title</a>
+              </h3>
+              <p class="blog-item__excerpt">
+                Excerpt for the second post. One or two sentences describing
+                the content is enough.
+              </p>
+            </div>
+          </li>
+
+          <li class="blog-item">
+            <time class="blog-item__date" datetime="2025-04-03">Apr 2025</time>
+            <div>
+              <h3 class="blog-item__title">
+                <a href="#">Third Article Title</a>
+              </h3>
+              <p class="blog-item__excerpt">
+                Third post excerpt. Add more <li class="blog-item"> entries following
+                the same pattern — newest first.
+              </p>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    ══════════ END MODE B: BLOG INDEX ════════════════════ -->
+
+
+    <!-- ── CONTACT STRIP ── -->
+    <section class="contact-strip" aria-labelledby="contact-work-heading">
+      <div class="container">
+        <h2 id="contact-work-heading">Have a project in mind?</h2>
+        <p>I'm available for freelance work and open-source collaborations.</p>
+        <a href="mailto:you@example.com" class="btn btn--primary">Get in touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════ FOOTER ════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> [Your Name]. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/"   target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
